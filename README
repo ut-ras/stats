@@ -1,0 +1,2 @@
+run charts.py or main.py. all the display stuff is in there. 
+new format, old format, data models, and sheets_client only import our spreadshets in a standardized format.
